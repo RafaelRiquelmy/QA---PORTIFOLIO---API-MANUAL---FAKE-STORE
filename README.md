@@ -1,4 +1,4 @@
-# QA---PORTIFOLIO---API---FAKE-STORE
+# QA---PORTIFOLIO---API MANUAL---FAKE-STORE
 # Testes de API — Fake Store API
 
 Projeto de portfólio em QA: testes funcionais **manuais** da [Fake Store API](https://fakestoreapi.com), uma API REST pública que simula uma loja virtual. O trabalho seguiu o ciclo completo de testes: planejamento, escrita dos casos, execução no Postman, registro dos defeitos e relatório final.
